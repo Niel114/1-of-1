@@ -1,0 +1,64 @@
+* {
+.content,
+.contact-section {
+  padding: 40px;
+}
+
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-section input,
+.contact-section textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+}
+
+.contact-section button {
+  padding: 12px;
+  background: orange;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.search-box {
+  margin-top: 10px;
+}
+
+.search-box input {
+  padding: 8px;
+}
+
+.search-box button {
+  padding: 8px 12px;
+  background: orange;
+  color: white;
+  border: none;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+@media(max-width:768px) {
+  nav ul {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+}
